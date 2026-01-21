@@ -1,0 +1,1069 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Zeara's - Creative Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+</head>
+<body>
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="preloader-content">
+            <div class="flower-loader">
+                <div class="flower-center"></div>
+                <div class="flower-petal p1"></div>
+                <div class="flower-petal p2"></div>
+                <div class="flower-petal p3"></div>
+                <div class="flower-petal p4"></div>
+                <div class="flower-petal p5"></div>
+            </div>
+            <p>Loading Zeara's Portfolio...</p>
+        </div>
+    </div>
+
+    <!-- Header & Navigation -->
+    <header class="main-header">
+        <div class="container">
+            <nav class="navbar">
+                <!-- Logo -->
+                <div class="nav-brand">
+                    <div class="logo">
+                        <div class="logo-icon">
+                            <svg viewBox="0 0 100 100" class="flower-logo">
+                                <circle cx="50" cy="50" r="15" class="flower-center"/>
+                                <path d="M50,25 C60,15 75,15 85,25 C95,35 90,50 80,50 C70,50 65,35 50,25" class="flower-petal"/>
+                                <path d="M75,50 C85,45 95,55 90,65 C85,75 75,75 70,65 C65,55 65,45 75,50" class="flower-petal"/>
+                                <path d="M50,75 C40,85 25,85 15,75 C5,65 10,50 20,50 C30,50 35,65 50,75" class="flower-petal"/>
+                                <path d="M25,50 C15,55 5,45 10,35 C15,25 25,25 30,35 C35,45 35,55 25,50" class="flower-petal"/>
+                            </svg>
+                        </div>
+                        <h1 class="logo-text">Zeara's</h1>
+                    </div>
+                </div>
+
+                <!-- Desktop Navigation -->
+                <div class="nav-menu">
+                    <ul class="nav-list">
+                        <li class="nav-item">
+                            <a href="#home" class="nav-link active" data-section="home">
+                                <i class="fas fa-home"></i>
+                                <span class="nav-text" data-i18n="nav.home">Home</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#biodata" class="nav-link" data-section="biodata">
+                                <i class="fas fa-user"></i>
+                                <span class="nav-text" data-i18n="nav.biodata">Biodata</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#education" class="nav-link" data-section="education">
+                                <i class="fas fa-graduation-cap"></i>
+                                <span class="nav-text" data-i18n="nav.education">Education</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#portfolio" class="nav-link" data-section="portfolio">
+                                <i class="fas fa-briefcase"></i>
+                                <span class="nav-text" data-i18n="nav.portfolio">Portfolio</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#gallery" class="nav-link" data-section="gallery">
+                                <i class="fas fa-images"></i>
+                                <span class="nav-text" data-i18n="nav.gallery">Gallery</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#sketch" class="nav-link" data-section="sketch">
+                                <i class="fas fa-palette"></i>
+                                <span class="nav-text" data-i18n="nav.sketch">Sketch</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#contact" class="nav-link" data-section="contact">
+                                <i class="fas fa-envelope"></i>
+                                <span class="nav-text" data-i18n="nav.contact">Contact</span>
+                            </a>
+                        </li>
+                        <li class="nav-item">
+                            <a href="#settings" class="nav-link" data-section="settings">
+                                <i class="fas fa-cog"></i>
+                                <span class="nav-text" data-i18n="nav.settings">Settings</span>
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Header Controls -->
+                <div class="nav-controls">
+                    <!-- Language Selector -->
+                    <div class="language-selector">
+                        <button class="language-btn" id="languageBtn">
+                            <i class="fas fa-globe"></i>
+                            <span class="language-text" id="currentLanguage">EN</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="language-dropdown" id="languageDropdown">
+                            <button class="language-option" data-lang="en">
+                                <span class="flag">🇺🇸</span> English
+                            </button>
+                            <button class="language-option" data-lang="id">
+                                <span class="flag">🇮🇩</span> Bahasa Indonesia
+                            </button>
+                            <button class="language-option" data-lang="ko">
+                                <span class="flag">🇰🇷</span> 한국어
+                            </button>
+                            <button class="language-option" data-lang="fr">
+                                <span class="flag">🇫🇷</span> Français
+                            </button>
+                            <button class="language-option" data-lang="es">
+                                <span class="flag">🇪🇸</span> Español
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Theme Toggle -->
+                    <div class="theme-toggle" id="themeToggle">
+                        <div class="toggle-circle"></div>
+                        <i class="fas fa-sun"></i>
+                        <i class="fas fa-moon"></i>
+                    </div>
+
+                    <!-- Edit Mode Toggle -->
+                    <button class="edit-toggle" id="editToggle">
+                        <i class="fas fa-edit"></i>
+                        <span class="edit-text" data-i18n="nav.edit">Edit Mode</span>
+                    </button>
+
+                    <!-- Mobile Menu Toggle -->
+                    <button class="menu-toggle" id="menuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+        <div class="mobile-nav-header">
+            <div class="mobile-logo">
+                <div class="logo-icon small">
+                    <svg viewBox="0 0 100 100" class="flower-logo">
+                        <circle cx="50" cy="50" r="10" class="flower-center"/>
+                        <path d="M50,30 C55,20 65,20 70,30 C75,40 70,50 60,50 C50,50 45,40 50,30" class="flower-petal"/>
+                    </svg>
+                    <h2>Zeara's</h2>
+                </div>
+            </div>
+            <button class="close-nav" id="closeNav">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="mobile-nav-content">
+            <a href="#home" class="mobile-nav-link active" data-section="home">
+                <i class="fas fa-home"></i>
+                <span data-i18n="nav.home">Home</span>
+            </a>
+            <a href="#biodata" class="mobile-nav-link" data-section="biodata">
+                <i class="fas fa-user"></i>
+                <span data-i18n="nav.biodata">Biodata</span>
+            </a>
+            <a href="#education" class="mobile-nav-link" data-section="education">
+                <i class="fas fa-graduation-cap"></i>
+                <span data-i18n="nav.education">Education</span>
+            </a>
+            <a href="#portfolio" class="mobile-nav-link" data-section="portfolio">
+                <i class="fas fa-briefcase"></i>
+                <span data-i18n="nav.portfolio">Portfolio</span>
+            </a>
+            <a href="#gallery" class="mobile-nav-link" data-section="gallery">
+                <i class="fas fa-images"></i>
+                <span data-i18n="nav.gallery">Gallery</span>
+            </a>
+            <a href="#sketch" class="mobile-nav-link" data-section="sketch">
+                <i class="fas fa-palette"></i>
+                <span data-i18n="nav.sketch">Sketch</span>
+            </a>
+            <a href="#contact" class="mobile-nav-link" data-section="contact">
+                <i class="fas fa-envelope"></i>
+                <span data-i18n="nav.contact">Contact</span>
+            </a>
+            <a href="#settings" class="mobile-nav-link" data-section="settings">
+                <i class="fas fa-cog"></i>
+                <span data-i18n="nav.settings">Settings</span>
+            </a>
+        </div>
+        <div class="mobile-nav-footer">
+            <div class="mobile-language-selector">
+                <select id="mobileLanguageSelect">
+                    <option value="en">🇺🇸 English</option>
+                    <option value="id">🇮🇩 Bahasa Indonesia</option>
+                    <option value="ko">🇰🇷 한국어</option>
+                    <option value="fr">🇫🇷 Français</option>
+                    <option value="es">🇪🇸 Español</option>
+                </select>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="container">
+                <div class="hero">
+                    <div class="hero-grid">
+                        <div class="hero-content">
+                            <div class="hero-text">
+                                <h1 class="hero-title">
+                                    <span class="greeting" data-i18n="hero.greeting">Hello, I'm</span>
+                                    <span class="highlight">Zahra Aulia Jamil</span>
+                                </h1>
+                                <p class="hero-subtitle" data-i18n="hero.subtitle">Creative Designer & Art Enthusiast</p>
+                                <p class="hero-description" data-i18n="hero.description">
+                                    A passionate student exploring the intersections of art, design, and technology. 
+                                    I believe in creating meaningful experiences through creative expression.
+                                </p>
+                                <div class="hero-actions">
+                                    <button class="btn btn-primary" id="viewPortfolio">
+                                        <span data-i18n="hero.view_portfolio">View Portfolio</span>
+                                        <i class="fas fa-arrow-right"></i>
+                                    </button>
+                                    <button class="btn btn-secondary" id="downloadCV">
+                                        <i class="fas fa-download"></i>
+                                        <span data-i18n="hero.download_cv">Download CV</span>
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="hero-stats">
+                                <div class="stat-item">
+                                    <div class="stat-icon">
+                                        <i class="fas fa-graduation-cap"></i>
+                                    </div>
+                                    <div class="stat-info">
+                                        <h3 class="stat-number">4+</h3>
+                                        <p class="stat-label" data-i18n="stats.education">Years Education</p>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-icon">
+                                        <i class="fas fa-project-diagram"></i>
+                                    </div>
+                                    <div class="stat-info">
+                                        <h3 class="stat-number">12+</h3>
+                                        <p class="stat-label" data-i18n="stats.projects">Projects</p>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-icon">
+                                        <i class="fas fa-award"></i>
+                                    </div>
+                                    <div class="stat-info">
+                                        <h3 class="stat-number">5</h3>
+                                        <p class="stat-label" data-i18n="stats.awards">Awards</p>
+                                    </div>
+                                </div>
+                                <div class="stat-item">
+                                    <div class="stat-icon">
+                                        <i class="fas fa-users"></i>
+                                    </div>
+                                    <div class="stat-info">
+                                        <h3 class="stat-number">8</h3>
+                                        <p class="stat-label" data-i18n="stats.clients">Happy Clients</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="hero-visual">
+                            <div class="profile-container">
+                                <div class="profile-frame">
+                                    <img src="https://images.unsplash.com/photo-1494790108755-2616b612b786?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                                         alt="Zahra's Profile" class="profile-image" id="profileImage">
+                                    <div class="image-overlay" id="imageUploadOverlay">
+                                        <i class="fas fa-camera"></i>
+                                        <span data-i18n="profile.change_photo">Change Photo</span>
+                                    </div>
+                                </div>
+                                <div class="profile-badge">
+                                    <i class="fas fa-star"></i>
+                                    <span data-i18n="profile.creative">Creative</span>
+                                </div>
+                                <div class="floating-elements">
+                                    <div class="floating-element" style="--delay: 0s">
+                                        <i class="fas fa-paint-brush"></i>
+                                    </div>
+                                    <div class="floating-element" style="--delay: 1s">
+                                        <i class="fas fa-palette"></i>
+                                    </div>
+                                    <div class="floating-element" style="--delay: 2s">
+                                        <i class="fas fa-heart"></i>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Biodata Section -->
+        <section id="biodata" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-user-circle"></i>
+                        <span data-i18n="biodata.title">Personal Information</span>
+                    </h2>
+                    <p class="section-subtitle" data-i18n="biodata.subtitle">Get to know more about me</p>
+                </div>
+
+                <div class="biodata-grid">
+                    <div class="biodata-card">
+                        <div class="biodata-header">
+                            <h3>
+                                <i class="fas fa-edit"></i>
+                                <span data-i18n="biodata.edit_info">Edit Information</span>
+                            </h3>
+                            <div class="biodata-actions">
+                                <button class="btn btn-icon" id="saveBiodata">
+                                    <i class="fas fa-save"></i>
+                                    <span data-i18n="common.save">Save</span>
+                                </button>
+                                <button class="btn btn-icon btn-outline" id="resetBiodata">
+                                    <i class="fas fa-redo"></i>
+                                    <span data-i18n="common.reset">Reset</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <form id="biodataForm" class="biodata-form">
+                            <div class="form-grid">
+                                <div class="form-group">
+                                    <label for="editName">
+                                        <i class="fas fa-signature"></i>
+                                        <span data-i18n="biodata.full_name">Full Name</span>
+                                    </label>
+                                    <input type="text" id="editName" value="Zahra Aulia Jamil">
+                                </div>
+                                <div class="form-group">
+                                    <label for="editBirth">
+                                        <i class="fas fa-birthday-cake"></i>
+                                        <span data-i18n="biodata.birth_date">Birth Date & Place</span>
+                                    </label>
+                                    <input type="text" id="editBirth" value="Magetan, 5 November 2007">
+                                </div>
+                                <div class="form-group">
+                                    <label for="editStatus">
+                                        <i class="fas fa-user-tag"></i>
+                                        <span data-i18n="biodata.status">Status</span>
+                                    </label>
+                                    <select id="editStatus">
+                                        <option value="student">Student</option>
+                                        <option value="professional">Professional</option>
+                                        <option value="freelancer">Freelancer</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="editEmail">
+                                        <i class="fas fa-envelope"></i>
+                                        <span data-i18n="biodata.email">Email</span>
+                                    </label>
+                                    <input type="email" id="editEmail" value="zahra@email.com">
+                                </div>
+                                <div class="form-group">
+                                    <label for="editPhone">
+                                        <i class="fas fa-phone"></i>
+                                        <span data-i18n="biodata.phone">Phone</span>
+                                    </label>
+                                    <input type="tel" id="editPhone" value="+62 812 3456 7890">
+                                </div>
+                                <div class="form-group">
+                                    <label for="editNationality">
+                                        <i class="fas fa-flag"></i>
+                                        <span data-i18n="biodata.nationality">Nationality</span>
+                                    </label>
+                                    <input type="text" id="editNationality" value="Indonesian">
+                                </div>
+                                <div class="form-group full-width">
+                                    <label for="editAddress">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span data-i18n="biodata.address">Address</span>
+                                    </label>
+                                    <textarea id="editAddress" rows="2">Magetan, East Java, Indonesia</textarea>
+                                </div>
+                                <div class="form-group full-width">
+                                    <label for="editBio">
+                                        <i class="fas fa-file-alt"></i>
+                                        <span data-i18n="biodata.biography">Biography</span>
+                                    </label>
+                                    <textarea id="editBio" rows="4">A passionate student with a deep interest in art and design. Currently pursuing education while developing creative skills through various projects and collaborations.</textarea>
+                                </div>
+                            </div>
+                        </form>
+
+                        <div class="biodata-display">
+                            <div class="info-grid">
+                                <div class="info-item">
+                                    <span class="info-label">
+                                        <i class="fas fa-signature"></i>
+                                        <span data-i18n="biodata.full_name">Full Name</span>
+                                    </span>
+                                    <span class="info-value" id="displayName">Zahra Aulia Jamil</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">
+                                        <i class="fas fa-birthday-cake"></i>
+                                        <span data-i18n="biodata.birth_date">Birth Date & Place</span>
+                                    </span>
+                                    <span class="info-value" id="displayBirth">Magetan, 5 November 2007</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">
+                                        <i class="fas fa-user-tag"></i>
+                                        <span data-i18n="biodata.status">Status</span>
+                                    </span>
+                                    <span class="info-value" id="displayStatus">Student</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">
+                                        <i class="fas fa-envelope"></i>
+                                        <span data-i18n="biodata.email">Email</span>
+                                    </span>
+                                    <span class="info-value" id="displayEmail">zahra@email.com</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">
+                                        <i class="fas fa-phone"></i>
+                                        <span data-i18n="biodata.phone">Phone</span>
+                                    </span>
+                                    <span class="info-value" id="displayPhone">+62 812 3456 7890</span>
+                                </div>
+                                <div class="info-item">
+                                    <span class="info-label">
+                                        <i class="fas fa-flag"></i>
+                                        <span data-i18n="biodata.nationality">Nationality</span>
+                                    </span>
+                                    <span class="info-value" id="displayNationality">Indonesian</span>
+                                </div>
+                                <div class="info-item full-width">
+                                    <span class="info-label">
+                                        <i class="fas fa-map-marker-alt"></i>
+                                        <span data-i18n="biodata.address">Address</span>
+                                    </span>
+                                    <span class="info-value" id="displayAddress">Magetan, East Java, Indonesia</span>
+                                </div>
+                                <div class="info-item full-width">
+                                    <span class="info-label">
+                                        <i class="fas fa-file-alt"></i>
+                                        <span data-i18n="biodata.biography">Biography</span>
+                                    </span>
+                                    <p class="info-value bio-text" id="displayBio">
+                                        A passionate student with a deep interest in art and design. Currently pursuing education while developing creative skills through various projects and collaborations.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-graduation-cap"></i>
+                        <span data-i18n="education.title">Education Background</span>
+                    </h2>
+                    <p class="section-subtitle" data-i18n="education.subtitle">My academic journey and qualifications</p>
+                </div>
+
+                <div class="education-container">
+                    <div class="education-timeline">
+                        <div class="timeline">
+                            <!-- Timeline items will be added dynamically -->
+                        </div>
+                    </div>
+
+                    <div class="education-form">
+                        <div class="form-card">
+                            <h3>
+                                <i class="fas fa-plus-circle"></i>
+                                <span data-i18n="education.add_education">Add Education</span>
+                            </h3>
+                            <form id="addEducationForm">
+                                <div class="form-group">
+                                    <label for="eduInstitution">
+                                        <i class="fas fa-school"></i>
+                                        <span data-i18n="education.institution">Institution</span>
+                                    </label>
+                                    <input type="text" id="eduInstitution" placeholder="Enter institution name">
+                                </div>
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="eduLevel">
+                                            <i class="fas fa-layer-group"></i>
+                                            <span data-i18n="education.level">Level</span>
+                                        </label>
+                                        <select id="eduLevel">
+                                            <option value="elementary">Elementary School</option>
+                                            <option value="middle">Middle School</option>
+                                            <option value="high">High School</option>
+                                            <option value="university">University</option>
+                                            <option value="course">Course/Certification</option>
+                                        </select>
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="eduYear">
+                                            <i class="fas fa-calendar-alt"></i>
+                                            <span data-i18n="education.year">Year</span>
+                                        </label>
+                                        <input type="text" id="eduYear" placeholder="e.g., 2020-2024">
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="eduDescription">
+                                        <i class="fas fa-file-alt"></i>
+                                        <span data-i18n="education.description">Description</span>
+                                    </label>
+                                    <textarea id="eduDescription" rows="3" placeholder="Describe your education experience"></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary full-width">
+                                    <i class="fas fa-plus"></i>
+                                    <span data-i18n="education.add">Add Education</span>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Portfolio Section -->
+        <section id="portfolio" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-briefcase"></i>
+                        <span data-i18n="portfolio.title">My Portfolio</span>
+                    </h2>
+                    <p class="section-subtitle" data-i18n="portfolio.subtitle">Showcasing my creative projects and works</p>
+                </div>
+
+                <div class="portfolio-container">
+                    <div class="portfolio-filter">
+                        <button class="filter-btn active" data-filter="all">
+                            <span data-i18n="portfolio.all">All</span>
+                        </button>
+                        <button class="filter-btn" data-filter="design">
+                            <i class="fas fa-paint-brush"></i>
+                            <span data-i18n="portfolio.design">Design</span>
+                        </button>
+                        <button class="filter-btn" data-filter="art">
+                            <i class="fas fa-palette"></i>
+                            <span data-i18n="portfolio.art">Art</span>
+                        </button>
+                        <button class="filter-btn" data-filter="web">
+                            <i class="fas fa-code"></i>
+                            <span data-i18n="portfolio.web">Web</span>
+                        </button>
+                        <button class="filter-btn" data-filter="photo">
+                            <i class="fas fa-camera"></i>
+                            <span data-i18n="portfolio.photo">Photography</span>
+                        </button>
+                    </div>
+
+                    <div class="portfolio-grid" id="portfolioGrid">
+                        <!-- Portfolio items will be added dynamically -->
+                    </div>
+
+                    <div class="portfolio-form">
+                        <div class="form-card">
+                            <h3>
+                                <i class="fas fa-plus-circle"></i>
+                                <span data-i18n="portfolio.add_project">Add Project</span>
+                            </h3>
+                            <form id="addPortfolioForm">
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="projectTitle">
+                                            <i class="fas fa-heading"></i>
+                                            <span data-i18n="portfolio.project_title">Project Title</span>
+                                        </label>
+                                        <input type="text" id="projectTitle" placeholder="Enter project title">
+                                    </div>
+                                    <div class="form-group">
+                                        <label for="projectCategory">
+                                            <i class="fas fa-tag"></i>
+                                            <span data-i18n="portfolio.category">Category</span>
+                                        </label>
+                                        <select id="projectCategory">
+                                            <option value="design">Design</option>
+                                            <option value="art">Art</option>
+                                            <option value="web">Web</option>
+                                            <option value="photo">Photography</option>
+                                        </select>
+                                    </div>
+                                </div>
+                                <div class="form-group">
+                                    <label for="projectDescription">
+                                        <i class="fas fa-file-alt"></i>
+                                        <span data-i18n="portfolio.description">Description</span>
+                                    </label>
+                                    <textarea id="projectDescription" rows="3" placeholder="Describe your project"></textarea>
+                                </div>
+                                <div class="form-group">
+                                    <label for="projectImage">
+                                        <i class="fas fa-image"></i>
+                                        <span data-i18n="portfolio.upload_image">Upload Image</span>
+                                    </label>
+                                    <div class="file-upload" id="projectUpload">
+                                        <input type="file" id="projectImage" accept="image/*" style="display: none;">
+                                        <div class="upload-area" id="projectUploadArea">
+                                            <i class="fas fa-cloud-upload-alt"></i>
+                                            <p data-i18n="portfolio.drop_image">Drop your image here or click to browse</p>
+                                            <span class="file-info" id="projectFileInfo"></span>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button type="submit" class="btn btn-primary full-width">
+                                    <i class="fas fa-plus"></i>
+                                    <span data-i18n="portfolio.add_project">Add Project</span>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Gallery Section -->
+        <section id="gallery" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-images"></i>
+                        <span data-i18n="gallery.title">Personal Gallery</span>
+                    </h2>
+                    <p class="section-subtitle" data-i18n="gallery.subtitle">Collection of my artworks and photographs</p>
+                </div>
+
+                <div class="gallery-container">
+                    <div class="gallery-controls">
+                        <button class="gallery-btn active" data-gallery="all">
+                            <span data-i18n="gallery.all">All</span>
+                        </button>
+                        <button class="gallery-btn" data-gallery="artwork">
+                            <i class="fas fa-paint-brush"></i>
+                            <span data-i18n="gallery.artwork">Artwork</span>
+                        </button>
+                        <button class="gallery-btn" data-gallery="photos">
+                            <i class="fas fa-camera"></i>
+                            <span data-i18n="gallery.photos">Photos</span>
+                        </button>
+                        <button class="gallery-btn" data-gallery="sketches">
+                            <i class="fas fa-pencil-alt"></i>
+                            <span data-i18n="gallery.sketches">Sketches</span>
+                        </button>
+                        <button class="gallery-btn" data-gallery="designs">
+                            <i class="fas fa-drafting-compass"></i>
+                            <span data-i18n="gallery.designs">Designs</span>
+                        </button>
+                    </div>
+
+                    <div class="gallery-grid" id="galleryGrid">
+                        <!-- Gallery items will be added dynamically -->
+                    </div>
+
+                    <div class="gallery-upload">
+                        <div class="upload-card">
+                            <h3>
+                                <i class="fas fa-cloud-upload-alt"></i>
+                                <span data-i18n="gallery.upload">Upload to Gallery</span>
+                            </h3>
+                            <div class="upload-zone" id="galleryUploadZone">
+                                <div class="upload-content">
+                                    <i class="fas fa-cloud-upload-alt"></i>
+                                    <h4 data-i18n="gallery.drop_files">Drop files here or click to upload</h4>
+                                    <p data-i18n="gallery.supported_formats">Supports: JPG, PNG, GIF, PDF (Max 10MB each)</p>
+                                </div>
+                                <input type="file" id="galleryFileInput" multiple accept="image/*,.pdf" style="display: none;">
+                            </div>
+                            <div class="upload-buttons">
+                                <button class="btn btn-outline" id="uploadFromDevice">
+                                    <i class="fas fa-folder-open"></i>
+                                    <span data-i18n="gallery.from_device">From Device</span>
+                                </button>
+                                <button class="btn btn-outline" id="uploadFromDrive">
+                                    <i class="fab fa-google-drive"></i>
+                                    <span data-i18n="gallery.from_drive">Google Drive</span>
+                                </button>
+                                <button class="btn btn-outline" id="uploadFromURL">
+                                    <i class="fas fa-link"></i>
+                                    <span data-i18n="gallery.from_url">From URL</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Sketch Section -->
+        <section id="sketch" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-palette"></i>
+                        <span data-i18n="sketch.title">Zeara's Sketch</span>
+                    </h2>
+                    <p class="section-subtitle" data-i18n="sketch.subtitle">A glimpse into my creative world</p>
+                </div>
+
+                <div class="sketch-container">
+                    <div class="sketch-editor">
+                        <div class="sketch-tabs">
+                            <button class="sketch-tab active" data-tab="hobbies">
+                                <i class="fas fa-heart"></i>
+                                <span data-i18n="sketch.hobbies">Hobbies</span>
+                            </button>
+                            <button class="sketch-tab" data-tab="favorites">
+                                <i class="fas fa-star"></i>
+                                <span data-i18n="sketch.favorites">Favorites</span>
+                            </button>
+                            <button class="sketch-tab" data-tab="inspiration">
+                                <i class="fas fa-lightbulb"></i>
+                                <span data-i18n="sketch.inspiration">Inspiration</span>
+                            </button>
+                            <button class="sketch-tab" data-tab="skills">
+                                <i class="fas fa-tools"></i>
+                                <span data-i18n="sketch.skills">Skills</span>
+                            </button>
+                        </div>
+
+                        <div class="sketch-content">
+                            <!-- Content will be loaded dynamically -->
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-envelope"></i>
+                        <span data-i18n="contact.title">Get In Touch</span>
+                    </h2>
+                    <p class="section-subtitle" data-i18n="contact.subtitle">Let's create something amazing together</p>
+                </div>
+
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="contact-content">
+                                <h3 data-i18n="contact.email">Email</h3>
+                                <p>zahra@email.com</p>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="contact-content">
+                                <h3 data-i18n="contact.phone">Phone</h3>
+                                <p>+62 812 3456 7890</p>
+                            </div>
+                        </div>
+                        <div class="contact-card">
+                            <div class="contact-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="contact-content">
+                                <h3 data-i18n="contact.location">Location</h3>
+                                <p data-i18n="contact.location_desc">Magetan, East Java, Indonesia</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contactName" data-i18n="contact.name">Your Name</label>
+                                    <input type="text" id="contactName" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contactEmail" data-i18n="contact.email">Email Address</label>
+                                    <input type="email" id="contactEmail" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactSubject" data-i18n="contact.subject">Subject</label>
+                                <input type="text" id="contactSubject" required>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactMessage" data-i18n="contact.message">Message</label>
+                                <textarea id="contactMessage" rows="5" required></textarea>
+                            </div>
+                            <div class="form-group">
+                                <label for="contactFile" data-i18n="contact.attachment">Attachment (Optional)</label>
+                                <div class="file-upload">
+                                    <input type="file" id="contactFile" style="display: none;">
+                                    <div class="upload-area small" id="contactUploadArea">
+                                        <i class="fas fa-paperclip"></i>
+                                        <span data-i18n="contact.choose_file">Choose file</span>
+                                    </div>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-primary full-width">
+                                <i class="fas fa-paper-plane"></i>
+                                <span data-i18n="contact.send_message">Send Message</span>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Settings Section -->
+        <section id="settings" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">
+                        <i class="fas fa-cog"></i>
+                        <span data-i18n="settings.title">Settings</span>
+                    </h2>
+                    <p class="section-subtitle" data-i18n="settings.subtitle">Customize your experience</p>
+                </div>
+
+                <div class="settings-container">
+                    <div class="settings-grid">
+                        <!-- Appearance Settings -->
+                        <div class="settings-card">
+                            <h3>
+                                <i class="fas fa-palette"></i>
+                                <span data-i18n="settings.appearance">Appearance</span>
+                            </h3>
+                            <div class="settings-group">
+                                <div class="setting-item">
+                                    <label for="themeSetting">
+                                        <i class="fas fa-moon"></i>
+                                        <span data-i18n="settings.theme">Theme</span>
+                                    </label>
+                                    <select id="themeSetting">
+                                        <option value="light">Light</option>
+                                        <option value="dark">Dark</option>
+                                        <option value="auto">Auto</option>
+                                    </select>
+                                </div>
+                                <div class="setting-item">
+                                    <label for="colorScheme">
+                                        <i class="fas fa-fill-drip"></i>
+                                        <span data-i18n="settings.color_scheme">Color Scheme</span>
+                                    </label>
+                                    <select id="colorScheme">
+                                        <option value="default">Default</option>
+                                        <option value="contrast">High Contrast</option>
+                                        <option value="pastel">Pastel</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Account Settings -->
+                        <div class="settings-card">
+                            <h3>
+                                <i class="fas fa-user-cog"></i>
+                                <span data-i18n="settings.account">Account</span>
+                            </h3>
+                            <div class="settings-group">
+                                <div class="setting-item">
+                                    <label for="privacySetting">
+                                        <i class="fas fa-lock"></i>
+                                        <span data-i18n="settings.privacy">Privacy</span>
+                                    </label>
+                                    <select id="privacySetting">
+                                        <option value="public">Public</option>
+                                        <option value="private">Private</option>
+                                        <option value="friends">Friends Only</option>
+                                    </select>
+                                </div>
+                                <div class="setting-item">
+                                    <label for="notifications">
+                                        <i class="fas fa-bell"></i>
+                                        <span data-i18n="settings.notifications">Notifications</span>
+                                    </label>
+                                    <div class="toggle-switch">
+                                        <input type="checkbox" id="notifications" checked>
+                                        <span class="toggle-slider"></span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Data Management -->
+                        <div class="settings-card">
+                            <h3>
+                                <i class="fas fa-database"></i>
+                                <span data-i18n="settings.data">Data Management</span>
+                            </h3>
+                            <div class="settings-group">
+                                <div class="setting-item">
+                                    <label for="autoSave">
+                                        <i class="fas fa-save"></i>
+                                        <span data-i18n="settings.auto_save">Auto Save</span>
+                                    </label>
+                                    <div class="toggle-switch">
+                                        <input type="checkbox" id="autoSave" checked>
+                                        <span class="toggle-slider"></span>
+                                    </div>
+                                </div>
+                                <div class="setting-item">
+                                    <label for="backupFrequency">
+                                        <i class="fas fa-history"></i>
+                                        <span data-i18n="settings.backup">Backup Frequency</span>
+                                    </label>
+                                    <select id="backupFrequency">
+                                        <option value="daily">Daily</option>
+                                        <option value="weekly">Weekly</option>
+                                        <option value="monthly">Monthly</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Advanced Settings -->
+                        <div class="settings-card">
+                            <h3>
+                                <i class="fas fa-sliders-h"></i>
+                                <span data-i18n="settings.advanced">Advanced</span>
+                            </h3>
+                            <div class="settings-group">
+                                <div class="setting-item">
+                                    <label for="animationSpeed">
+                                        <i class="fas fa-running"></i>
+                                        <span data-i18n="settings.animation">Animation Speed</span>
+                                    </label>
+                                    <select id="animationSpeed">
+                                        <option value="slow">Slow</option>
+                                        <option value="normal" selected>Normal</option>
+                                        <option value="fast">Fast</option>
+                                        <option value="none">None</option>
+                                    </select>
+                                </div>
+                                <div class="setting-item">
+                                    <label for="cacheSize">
+                                        <i class="fas fa-hdd"></i>
+                                        <span data-i18n="settings.cache">Cache Size</span>
+                                    </label>
+                                    <select id="cacheSize">
+                                        <option value="small">Small (50MB)</option>
+                                        <option value="medium" selected>Medium (100MB)</option>
+                                        <option value="large">Large (250MB)</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Settings Actions -->
+                    <div class="settings-actions">
+                        <button class="btn btn-primary" id="saveSettings">
+                            <i class="fas fa-save"></i>
+                            <span data-i18n="settings.save">Save Settings</span>
+                        </button>
+                        <button class="btn btn-outline" id="resetSettings">
+                            <i class="fas fa-redo"></i>
+                            <span data-i18n="settings.reset">Reset to Default</span>
+                        </button>
+                        <button class="btn btn-danger" id="exportData">
+                            <i class="fas fa-download"></i>
+                            <span data-i18n="settings.export">Export All Data</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="logo">
+                        <div class="logo-icon small">
+                            <svg viewBox="0 0 100 100" class="flower-logo">
+                                <circle cx="50" cy="50" r="10" class="flower-center"/>
+                                <path d="M50,30 C55,20 65,20 70,30 C75,40 70,50 60,50 C50,50 45,40 50,30" class="flower-petal"/>
+                            </svg>
+                        </div>
+                        <h3>Zeara's</h3>
+                    </div>
+                    <p class="footer-tagline" data-i18n="footer.tagline">Creative Portfolio & Personal Website</p>
+                </div>
+                
+                <div class="footer-social">
+                    <a href="#" class="social-link" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Behance">
+                        <i class="fab fa-behance"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="Dribbble">
+                        <i class="fab fa-dribbble"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="LinkedIn">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="#" class="social-link" aria-label="GitHub">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+                
+                <p class="footer-copyright">
+                    © 2024 Zeara's Portfolio. 
+                    <span data-i18n="footer.rights">All rights reserved.</span>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Upload Modal -->
+    <div class="modal" id="uploadModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>
+                    <i class="fas fa-cloud-upload-alt"></i>
+                    <span data-i18n="modal.upload">Upload Files</span>
+                </h3>
+                <button class="close-modal" id="closeUploadModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <!-- Content loaded dynamically -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <!-- Scripts -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="translations.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
